@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PEC | CECYTEO EMSAD-35</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+/* MENÚ */
+header{
+    background:#003366;
+    position:sticky;
+    top:0;
+}
+
+nav{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 0;
+}
+
+.logo{
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.menu{
+    display:flex;
+    list-style:none;
+}
+
+.menu li{
+    margin-left:20px;
+}
+
+.menu li a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.menu li a:hover{
+    color:#66ccff;
+}
+
+/* PORTADA */
+.hero{
+    background:linear-gradient(
+    rgba(0,0,0,.5),
+    rgba(0,0,0,.5)),
+    url("img/pec.jpg");
+
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:800px;
+    margin:auto;
+    font-size:20px;
+}
+
+/* SECCIONES */
+section{
+    padding:70px 20px;
+}
+
+.contenedor{
+    max-width:1100px;
+    margin:auto;
+}
+
+h2{
+    text-align:center;
+    color:#003366;
+    margin-bottom:20px;
+}
+
+.texto{
+    text-align:center;
+    line-height:1.8;
+    color:#2a1fc5;
+}
+
+/* TARJETAS */
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+    margin-top:30px;
+}
+
+.card{
+    background:white;
+    width:320px;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.card h3{
+    color:#006699;
+    margin-bottom:15px;
+    text-align:center;
+}
+
+.card p{
+    text-align:justify;
+}
+
+/* GALERÍA */
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.galeria img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+/* FOOTER */
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <div class="logo">CECYTEO EMSAD-35</div>
+
+        <ul class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="pec.html">PEC</a></li>
+            <li><a href="Diseño_Digital.html">Diseño Digital</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- PORTADA -->
+<section class="hero">
+    <h1>PEC HUELLAS</h1>
+    <p>
+        Cuidado Animal y Salud Comunitaria
+    </p>
+</section>
+
+<!-- DESCRIPCIÓN -->
+<section>
+    <div class="contenedor">
+        <h2>¿Qué es el PEC?</h2>
+
+        <p class="texto">
+            El Proyecto Escolar Comunitario "HUELLAS. Cuidado Animal y Salud Comunitaria"
+            busca fomentar la tenencia responsable de mascotas, el respeto por los animales
+            y la participación activa de la comunidad en acciones que promuevan el bienestar
+            animal y la salud pública.
+        </p>
+    </div>
+</section>
+
+<!-- OBJETIVOS -->
+<section style="background:#dfefff;">
+    <div class="contenedor">
+
+        <h2>Objetivos del Proyecto</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🐾 Bienestar Animal</h3>
+                <p>
+                    Promover el cuidado responsable de perros y gatos mediante acciones de sensibilización.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>💉 Salud Comunitaria</h3>
+                <p>
+                    Difundir la importancia de la vacunación, esterilización y prevención de enfermedades.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🤝 Participación Social</h3>
+                <p>
+                    Involucrar a estudiantes y comunidad en actividades de apoyo y protección animal.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ACTIVIDADES -->
+<section>
+    <div class="contenedor">
+
+        <h2>Actividades Realizadas</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🐕 CAMPAÑA DE VACUNACIÓN </h3>
+                <p>
+                    Se realizo con el objetivo de evitar enfermedades en las macotas(perros y gatos)
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🏆 ESTERILIZACIÓN </h3>
+                <p>
+                    Se hizo para evitar la sobrepoblación de perros 
+                </p>
+            </div>
+
+
+        </div>
+
+    </div>
+</section>
+
+<!-- GALERÍA -->
+<section style="background:#dfefff;">
+    <div class="contenedor">
+<img src="img/CAMPAÑA DE VACUNACIÓN.jpg"
+     alt="Actividad 1"
+     style="width:500px;height:450px;">
+
+<img src="img/Esterilización.jpg"
+     alt="Actividad 2"
+     style="width:500px;height:450px;">
+       
+
+    </div>
+</section>
+
+<footer>
+    <p>PEC HUELLAS | CECYTEO EMSAD-35 © 2026</p>
+</footer>
+
+</body>
+</html>
